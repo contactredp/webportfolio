@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&family=Jost:wght@400&display=swap" rel="stylesheet">
+
+  <title>
+    Lenin Red Paje's Web Developer Portfolio
+  </title>
+
+  <meta name="description" content="Hi, I'm Lenin Red Paje, a web developer based in Philippines specializing in full stack development.">
+  <meta name="keywords" content="Lenin Red Paje, web developer, HTML, CSS, JavaScript, React, Bootstrap">
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+  <!-- ***** Header ***** -->
+
+  <header class="header" role="banner" id="top">
+    <div class="row">
+      <nav class="nav" role="navigation">
+        <ul class="nav__items">
+          <li class="nav__item">
+            <a href="#landing" class="nav__link">Home</a>
+          </li>
+          <li class="nav__item"><a href="#projects" class="nav__link">My Projects</a></li>
+          <li class="nav__item"><a href="#tools" class="nav__link">Tools</a></li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="header__text-box row">
+      <div class="header__text">
+        <h1 class="heading-primary">
+          <!-- Replace the following name with your name -->
+          <span>Lenin Red Paje</span>
+        </h1>
+        <!-- Put a small paragraph about yourself -->
+        <p>Full Stack Web Developer</p>
+        <a href="#contact" class="btn btn--pink">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main role="main">
+
+    <!-- ***** About ***** -->
+
+    <section class="about" id="landing">
+      <div class="row">
+        <h2>About Me</h2>
+        <div class="about__content">
+          <div class="about__text">
+            <!-- Replace the below paragraph with info about yourself -->
+            <p>
+              I’m a Full Stack Web Developer with a passion for building scalable, user-focused web applications. I enjoy working across the entire stack — from designing intuitive front-end interfaces to developing efficient back-end systems and managing databases.
+
+              I focus on writing clean, maintainable code and building applications that are both performant and secure. Whether collaborating on a team project or building independently, I value problem-solving, continuous learning, and delivering solutions that create real impact.
+            </p>
+            <!-- Provide a link to your resume -->
+            <a href="https://github.com/" class="btn">My Resume</a>
+          </div>
+
+          <div class="about__photo-container">
+            <!-- Add a nice photo of yourself -->
+            <img class="about__photo" src="./images/len.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ***** Work ***** -->
+
+    <section class="work" id="projects">
+      <div class="row">
+        <h2>My Projects</h2>
+        <div class="work__boxes">
+
+          <!-- Each div with the work__box class is a project. -->
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>E-commerce API Documentation</h3>
+              <p>
+                Dynamic E-Commerce Workflow Management. The system features dynamic routes for order processing, real-time inventory updates, and secure user authentication. It also supports seamless automated order reporting and comprehensive product management. Documented Backend API published publicly using Postman.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_database-tables_yft5.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Course Booking API Documentation</h3>
+              <p>
+                RESTful API for managing course enrollments, featuring user registration, authentication, and retrieval of user details. Supports course creation, updates, archiving, activation, and student enrollment. Publicly documented using Postman.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_spreadsheet_uj8z.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Course booking App</h3>
+              <p>
+                A MERN-stack course enrollment system featuring user registration, authentication, and profile management. Authenticated users can create, update, archive, and activate courses. The platform also allows users to browse available courses and enroll seamlessly.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_booking_8vl5.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>E-commerce App</h3>
+              <p>
+                MERN E-Commerce Platform. The platform features dynamic product catalog with filtering and sorting, real-time search, seamless cart updates, secure checkout, and a comprehensive admin dashboard with real-time analytics and user management capabilities.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_online-shopping_hgf6.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Airline Booking System Mockup</h3>
+              <p>
+                Side Project: Conceptual design showcasing an intuitive UI for flight search, seat selection, and booking confirmation, focusing on user experience and workflow efficiency.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_aircraft_usu4.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Airline Booking System Prototype</h3>
+              <p>
+                Side Project: Interactive prototype simulating end-to-end airline booking functionalities, including flight search, reservation, payment processing, and real-time ticket management.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_travel-booking_a6s2.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Short Courses Capstone</h3>
+              <p>
+                Placeholder for your Short courses capstone project.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_static-assets_di5m.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Short Courses Capstone</h3>
+              <p>
+                Placeholder for your Short courses capstone project.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_app-benchmarks_ls0m.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+          <div class="work__box">
+            <div class="work__text">
+              <h3>Short Courses Capstone</h3>
+              <p>
+                Placeholder for your Short courses capstone project.
+              </p>
+
+              <div class="work__links">
+                <a href="https://github.com/" target="_blank" class="link__text">
+                  Visit Site <span>&rarr;</span>
+                </a>
+                <a href="https://github.com/" title="View Source Code" target="_blank">
+                  <img src="./images/github.svg" class="work__code" alt="GitHub">
+                </a>
+              </div>
+            </div>
+            <div class="work__image-box">
+              <img src="./images/undraw_app-dark-mode_6ji2.png" class="work__image" alt="Project 1" />
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ***** Tools ***** -->
+    <section class="tools" id="tools">
+      <div class="row">
+        <h2>Tools</h2>
+        <div class="tools__categories">
+
+          <div class="tools__category">
+            <h3>Front End</h3>
+            <div class="tools__grid">
+              <img src="./images/html.png" alt="HTML" class="tools__icon">
+              <img src="./images/css.png" alt="CSS" class="tools__icon">
+              <img src="./images/bootstrap.png" alt="Bootstrap" class="tools__icon">
+              <img src="./images/javascript.png" alt="JavaScript" class="tools__icon">
+            </div>
+          </div>
+
+          <div class="tools__category">
+            <h3>MERN</h3>
+            <div class="tools__grid">
+              <img src="./images/mongodb.png" alt="MongoDB" class="tools__icon">
+              <img src="./images/express.png" alt="Express" class="tools__icon">
+              <img src="./images/react.png" alt="React" class="tools__icon">
+              <img src="./images/node.png" alt="Node" class="tools__icon">
+            </div>
+          </div>
+
+          <div class="tools__category">
+            <h3>Other Tools</h3>
+            <div class="tools__grid">
+              <img src="./images/heroku.png" alt="Heroku" class="tools__icon">
+              <img src="./images/git.png" alt="Git" class="tools__icon">
+              <img src="./images/postman.png" alt="Postman" class="tools__icon">
+              <img src="./images/sublime.png" alt="Sublime" class="tools__icon">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ***** Contact ***** -->
+  <section class="contact" id="contact">
+    <div class="row">
+      <h2>Get in Touch</h2>
+      <div class="contact__content">
+
+        <form class="contact__form">
+          <div class="contact__form-group">
+            <input type="text" class="contact__input" placeholder="First Name M.I. Last Name">
+          </div>
+          <div class="contact__form-group">
+            <input type="email" class="contact__input" placeholder="Email">
+          </div>
+          <div class="contact__form-group">
+            <textarea class="contact__input contact__textarea" placeholder="Message" rows="6"></textarea>
+          </div>
+          <div class="contact__bottom">
+            <div class="contact__socials">
+              <a href="https://www.linkedin.com/in/yourprofile" target="_blank" class="contact__social-link">
+                <img src="./images/linkedin.svg" alt="LinkedIn" class="contact__social-icon">
+              </a>
+              <a href="https://gitlab.com/yourprofile" target="_blank" class="contact__social-link">
+                <img src="./images/gitlab-logo-black-and-white.png" alt="GitLab" class="contact__social-icon">
+              </a>
+              <a href="https://github.com/yourprofile" target="_blank" class="contact__social-link">
+                <img src="./images/github.svg" alt="GitHub" class="contact__social-icon">
+              </a>
+            </div>
+            <button type="submit" class="btn btn--pink contact__btn">Submit</button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ***** Footer ***** -->
+
+  <footer role="contentinfo" class="footer">
+    <div class="row">
+      
+      <p>
+        Lenin Red Paje
+      </p>
+      <p>
+        Full Stack Web Developer
+      </p>
+      <p>
+        &copy; All Rights Reserved 2026
+      </p>
+      
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top" title="Back to Top">
+    <img src="./images/arrow-up.svg" alt="Back to Top" class="back-to-top__image"/>
+  </a>
+  <script src="./index.js"></script>
+</body>
+
+</html>
